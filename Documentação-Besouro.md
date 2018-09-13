@@ -1,1 +1,1 @@
-[Operando notificações via admin]
+[[Operando notificações via admin|operando_notificacoes_via_admin]]
