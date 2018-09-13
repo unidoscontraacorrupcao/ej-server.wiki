@@ -1,7 +1,7 @@
 ### Notificação de admin
 
 1- Vá em messages  
-2- Preencha "Title" (xx char), "Body" (xx char) e opcionalmente "Link"  
+2- Preencha "Title" (40 char max), "Body" (150 char max) e opcionalmente "Link"  
 3- Escolha o channel (1)  
 4- "Status" e "Target" deixar como está  
 5- Salve a mensagem  
